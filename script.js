@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000/predit";
+const API_URL = "https://titanic-4-p9zl.onrender.com";
 
 function predict() {
     const data = {

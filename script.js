@@ -1,4 +1,4 @@
-const API_URL = "https://titanic-3-xqcx.onrender.com";
+const API_URL = "https://titanic-1-w0w2.onrender.com/predict";
 
 function predict() {
     const data = {
